@@ -16,7 +16,7 @@ The program should handle invalid inputs, prevent duplicate items, and validate 
 ![Program Screenshot](Outputs/sample.png)
 
 ## Author
-Feanne Malasarte
+Fe Anne Malasarte
 
 ## Screenshot of Running Program
 ![Program Screenshot](Outputs/output.png)
